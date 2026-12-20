@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090B">
+<title>{% if page.title %}{{ page.title }} · {% endif %}QUIETCOVE</title>
+<meta name="description" content="{{ page.description | default: 'QUIETCOVE(주식회사 콰이어트코브) 공지사항' }}">
+<meta property="og:title" content="{{ page.title | default: 'QUIETCOVE' }}">
+<meta property="og:description" content="{{ page.description | default: 'QUIETCOVE(주식회사 콰이어트코브)' }}">
+<meta property="og:image" content="https://quietcove.co.kr/assets/og-home.png">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;700&amp;family=Noto+Serif+KR:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+html{background:#09090B}
+body{margin:0;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.eyebrow{margin:0 0 20px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.18em;color:#C8F560}
+.ttl{margin:0;font-size:clamp(40px,6vw,80px);font-weight:300;letter-spacing:-0.045em;line-height:1.05}
+.ttl b{font-weight:700}
+.sub{margin:20px 0 0;font-size:16px;line-height:1.7;color:#8E8E96}
+.nlist{list-style:none;margin:0;padding:0;border-top:1px solid #26262C}
+.nlist li{border-bottom:1px solid #26262C}
+.nlist a{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:26px 0;text-decoration:none;transition:color .3s,padding .35s}
+.nlist a:hover{color:#C8F560;padding-left:12px}
+.nlist .d{width:104px;font-size:14px;color:#8E8E96;font-variant-numeric:tabular-nums}
+.nlist .t{flex:1 1 320px;font-size:19px;font-weight:500}
+.nlist .c{font-size:12px;padding:5px 12px;border:1px solid #33333A;border-radius:999px;color:#B9B9C0}
+.nlist .empty{padding:26px 0;color:#8E8E96}
+.post-title{margin:0;font-size:clamp(30px,4.4vw,56px);font-weight:600;letter-spacing:-0.035em;line-height:1.2}
+.prose{max-width:760px;font-size:17px;line-height:1.85;color:#D6D4CF}
+.prose p{margin:0 0 1.2em}.prose ul,.prose ol{margin:0 0 1.2em;padding-left:1.3em}.prose li{margin:.3em 0}
+.prose a{color:#C8F560;text-decoration:none;border-bottom:1px solid rgba(200,245,96,.4)}
+.prose h2,.prose h3{color:#EDEBE6;margin:2em 0 .6em;letter-spacing:-0.02em}
+.prose strong{color:#EDEBE6}
+.prose img{max-width:100%;border-radius:16px}
+.back{display:inline-flex;margin-top:48px;font-size:14px;color:#C8F560;text-decoration:none}
+@media (max-width:760px){.nlist .d{width:auto}}
+</style>
+</head>
+<body>
+<div style="background:#0B0B0D;font-family:'Inter','Noto Sans KR',system-ui,sans-serif;color:#EDEBE6;min-height:100vh;display:flex;flex-direction:column">
+<header style="width:100%;max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px">
+<a href="/" aria-label="quietcove 처음으로"><img src="/assets/quietcove-logo-white.svg" alt="quietcove" style="height:30px;display:block"></a>
+<nav style="display:flex;flex-wrap:wrap;gap:28px;font-size:15px;font-weight:500;color:#B9B9C0"><a href="/#apps" style="text-decoration:none">앱</a><a href="/#studio" style="text-decoration:none">스튜디오</a><a href="/notice/" style="text-decoration:none;color:#C8F560">공지사항</a><a href="/#contact" style="text-decoration:none">문의</a></nav>
+</header>
+<main style="flex:1">
+{{ content }}
+</main>
+<footer style="background:#000000;color:#EDEBE6"><div style="max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box;padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:20px">
+<img src="/assets/quietcove-logo-white.svg" alt="quietcove" style="height:24px;width:auto;align-self:flex-start">
+<p style="margin:0;font-size:13px;line-height:1.7;color:#7E8893">주식회사 콰이어트코브 · 대표 최이진 · 사업자등록번호 680-88-03311 · 서울특별시 강남구 논현로10길 30, 505-J15<br>© 2026 주식회사 콰이어트코브</p>
+<p style="margin:0;font-size:13px;display:flex;flex-wrap:wrap;gap:8px 20px"><a href="/mirae/" style="color:#B9B9C0">미래낭독</a><a href="/chuckboss/" style="color:#B9B9C0">척척실장</a><a href="/mirae/privacy/" style="color:#B9B9C0">미래낭독 개인정보 처리방침</a><a href="/mirae/terms/" style="color:#B9B9C0">미래낭독 이용약관</a></p></div></footer>
+</div>
+</body>
+</html>

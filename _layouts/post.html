@@ -1,14 +1,12 @@
 ---
-layout: default
+layout: dark
 ---
-    <div class="wrap narrow">
-      <div class="doc-head">
-        <p class="eyebrow">NOTICE{% if page.category %} · {{ page.category }}{% endif %}</p>
-        <h1>{{ page.title }}</h1>
-        <p class="meta">{{ page.date | date: "%Y년 %-m월 %-d일" }} · 주식회사 콰이어트코브</p>
-      </div>
-      <div class="prose">
+<article class="wrap" style="padding-top:clamp(48px,8vw,112px);padding-bottom:clamp(80px,10vw,140px)">
+  <p class="eyebrow">● NOTICE{% if page.category %} · {{ page.category }}{% endif %}</p>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <p class="sub" style="margin-bottom:clamp(40px,5vw,64px);padding-bottom:28px;border-bottom:1px solid #26262C">{{ page.date | date: "%Y년 %-m월 %-d일" }} · 주식회사 콰이어트코브</p>
+  <div class="prose">
 {{ content }}
-        <a class="back" href="/notice/">← 공지사항 목록</a>
-      </div>
-    </div>
+  </div>
+  <a class="back" href="/notice/">← 공지사항 목록</a>
+</article>
